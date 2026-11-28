@@ -1,3 +1,4 @@
+from characters import school_custodian
 from room import Room
 ## todo more rooms -- unique interacts in each room
 ##############################################################
@@ -30,6 +31,7 @@ school_main_hall.exits["west"] = school_gym
 school_courtyard.exits["south"] = school_gym
 
 
-
+## adding npc to rooms
+school_courtyard.npc.append(school_custodian)
 
 
