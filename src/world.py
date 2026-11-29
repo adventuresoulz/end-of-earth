@@ -32,6 +32,6 @@ school_courtyard.exits["south"] = school_gym
 
 
 ## adding npc to rooms
-school_courtyard.npc.append(school_custodian)
+school_courtyard.npcs.append(school_custodian)
 
 

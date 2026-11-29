@@ -6,10 +6,10 @@ def show_actions_menu(): # actions menu
     print("Choose your next action: ")
     print("'Look': See what's around the room")
     print("'Go': If possible move to the next room based on direction('north,south,east,west')")  # if not possible should give hint to requirements
-    print("'Status': Show current health and items")
+    print("'Status': Show current health and items") ##todo not working yet
     print("'Help': See the options again")
     print("'Menu': Pull up the main menu")
-
+##  print("'Speak': Talk to any available character by using 'speak' + the characters name") ##todo this is the character interaction choice
 ##################################################################
 # a "playing" game state
 def play_game():
@@ -25,6 +25,8 @@ def play_game():
         match action_choice[0]:
             case "look":
                 print(f"{current_room.name} {current_room.description}") # room descriptions
+                for npc in current_room.npcs:
+                    print(f"{npc.name} is here. {npc.description}")
             case "go":
                 if len(action_choice) < 2:
                     print("Choose a direction you would like to go with 'go north' or 'go south' or 'go east' or 'go west'")

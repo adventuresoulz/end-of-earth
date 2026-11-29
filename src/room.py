@@ -3,6 +3,5 @@ class Room:
         self.name = name
         self.description = description
         self.exits = {}
-        self.npc = []
+        self.npcs = []
 
-## todo create empty dictionary for adding npc to specific rooms later on in world
