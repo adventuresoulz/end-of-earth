@@ -14,3 +14,4 @@ As my progress continues I will update it here and hopefully this keeps me hones
 ## Progress log
 Pretty simple menu for now. 5 options to choose from only one of them actually works for now "exit".
 Rooms are minimally functional. The functions for moving rooms is working now and will allow me to create more unique rooms going forward.
+New rooms created with their base descriptions. New NPC's classes added with a test npc and their description incorporated into a room.
